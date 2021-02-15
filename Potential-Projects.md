@@ -6,3 +6,4 @@
 * Add support for ODS import and export of spreadsheets
 * Remove all dialogs that say "You should have selected something"
 * Put big OCC calls inside a cancellable modal dialog
+* Add Python access to some internals of the Preferences dialog (see https://forum.freecadweb.org/viewtopic.php?f=22&t=55481#p477271)
