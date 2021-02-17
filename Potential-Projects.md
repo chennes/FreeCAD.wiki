@@ -1,6 +1,7 @@
 # Interesting Projects
 (In no particular order)
 
+* Spreadsheet auto-alias (1d and 2d)
 * Animated/cycling splashscreen
 * Remove Drawing dependency from TechDraw
 * Add support for ODS import and export of spreadsheets
