@@ -9,3 +9,4 @@
 * Put big OCC calls inside a cancellable modal dialog
 * Add Python access to some internals of the Preferences dialog (see https://forum.freecadweb.org/viewtopic.php?f=22&t=55481#p477271)
 * Use normal font-picker in Draft, for shape text and annotations
+* Simplify and standardize VectorListEditor
